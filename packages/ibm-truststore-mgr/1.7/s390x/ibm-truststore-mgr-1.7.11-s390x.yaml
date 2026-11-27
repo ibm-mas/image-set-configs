@@ -2,6 +2,6 @@ apiVersion: mirror.openshift.io/v1alpha2
 kind: ImageSetConfiguration
 mirror:
   additionalImages:
-  - name: icr.io/cpopen/ibm-truststore-mgr-operator-bundle@sha256:c2b16bf0582eb8e18538e4d7ddcf86a4a5d2484e11edf5271bd968e88c5b25d4
-  - name: icr.io/cpopen/ibm-truststore-mgr/worker:1.7.11-s390x@sha256:65c2215bdd98ffa0cf5e393ccb269a30e97b37a6846d4105415f1de6c9c406f7
-  - name: icr.io/cpopen/ibm-truststore-mgr:1.7.11-s390x@sha256:8fd178471df5afad8b406269ecbabad66ef87d64b4bc665d57c6193b67ae9bab
+  - name: icr.io/cpopen/ibm-truststore-mgr-operator-bundle@sha256:f4780db5dbda2e177e7cec8f7d66c95f1a4f2ab51f5017a7a50f371d9d20e67c
+  - name: icr.io/cpopen/ibm-truststore-mgr/worker:1.7.11-s390x@sha256:42db49a14b6097b440a1a6b6fbe34e2f4ea33ea09076001bbbe9f27bb2ea4e74
+  - name: icr.io/cpopen/ibm-truststore-mgr:1.7.11-s390x@sha256:96344d650a5372289065325fbaf1a862ff008fa4b305c02d9af9a26c7b7b908d
