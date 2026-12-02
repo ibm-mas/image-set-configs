@@ -2,7 +2,7 @@ apiVersion: mirror.openshift.io/v1alpha2
 kind: ImageSetConfiguration
 mirror:
   additionalImages:
-  - name: icr.io/cpopen/ibm-data-dictionary-operator-bundle@sha256:6e2c98790db259c8ec0419da253f2cf29933107d5e52314a7c05e71c51f46855
+  - name: icr.io/cpopen/ibm-data-dictionary-operator-bundle@sha256:c277d9b2b0b587cbfc74e4d3f0ecc46844b5646a87e41c939e3d7677b4b58e7b
   - name: cp.icr.io/cp/datadictionary/kitt-v3-router:3.3.69@sha256:02edb2c5f0b770c649d62e56cb03560f3741958861785b20b38a03468d539370
   - name: cp.icr.io/cp/datadictionary/kitt-v3-user-store:3.3.69@sha256:f701985793e10763f21ae04a929b325ee3694dea30e3ea6478969302a1cc7736
   - name: cp.icr.io/cp/datadictionary/kitt-v3-graph-service:3.3.69@sha256:158bd487b28e01806331a3ff39147a80d7c76be67438a68d8257f784a717d432
