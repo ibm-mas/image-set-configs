@@ -2,9 +2,9 @@ apiVersion: mirror.openshift.io/v1alpha2
 kind: ImageSetConfiguration
 mirror:
   additionalImages:
-  - name: icr.io/cpopen/ibm-mas-facilities-operator-bundle@sha256:5d689c54280eb8a76863af9e060b171b1f7d3081820f3dc9c41f940f39c9dcf7
-  - name: cp.icr.io/cp/facilities/ibm-mas-facilities-ws:9.1.17@sha256:90be63d581ff374a98a1282fc5993313ff79f2837059237dcdd153dae2d9fe41
-  - name: cp.icr.io/cp/facilities/usersyncagent:1.0.7-pre.master_25@sha256:d807c3303dcd81c71e0829010164afd669f8b48911898352d14113fb08847456
+  - name: icr.io/cpopen/ibm-mas-facilities-operator-bundle@sha256:9d7f7c88e77a6416bee21cc004ca0ab62f7e80e5baa269108efe885e8ceea558
+  - name: cp.icr.io/cp/facilities/ibm-mas-facilities-ws:9.1.17@sha256:d782034cb9993c5ec8cdaae742ca2e42fad7a955b9ab156259a0223bef1cdc29
+  - name: cp.icr.io/cp/facilities/usersyncagent:1.0.7@sha256:6f74ac9c8bad0516fdfe8fd28138793ce4501d5d1d898c6f7502e6c2c25b3bf8
   - name: cp.icr.io/cp/facilities/datainit:9.1.17@sha256:6ca04c82270cb2a0bb2229924fe332077ae8360c4ef2c10a2e80f5c00af52bb8
   - name: cp.icr.io/cp/facilities/platform:9.1.17@sha256:a49017bcafc5daded96ce2d8cc005f40897c9f8da6736f06823313768f00407e
-  - name: icr.io/cpopen/ibm-mas-facilities:9.1.17@sha256:2e52f96cd43e33c9fc06ec1031ecec7228b088441cf20da159f0894263eab914
+  - name: icr.io/cpopen/ibm-mas-facilities:9.1.17@sha256:9872b14534018d2f00d69c83ab5f24114b67a09fe5bc7a4cfad2dda10a53c9e2
