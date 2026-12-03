@@ -1,0 +1,42 @@
+apiVersion: mirror.openshift.io/v1alpha2
+kind: ImageSetConfiguration
+mirror:
+  additionalImages:
+  - name: icr.io/cpopen/ibm-mas-operator-bundle@sha256:aa90eefe86d4c89ddc99169a23f2905c86426cd289f9b2287717ad13d003a1bf
+  - name: cp.icr.io/cp/mas/ibm-mas-suite:9.2.11-amd64@sha256:338603fd2150e49e32dc703de5a63bc18627863b64543752413544d37f888ddf
+  - name: cp.icr.io/cp/mas/kubectl:5.0.52-amd64@sha256:36d46e1fcec9e4b1987319de48fba532940e756b2ee31572cc0ce8d2160f89b1
+  - name: cp.icr.io/cp/mas/ltpakeys-generator:3.4.15-amd64@sha256:e4d1e7983b0bdea24f7e73834b0e149b94c37692a5c274afbacf1ce5921405ad
+  - name: cp.icr.io/cp/mas/internalapi:14.4.12-amd64@sha256:ef973241cc53814b693a0d9f2c43484ede1db6bbfe721183a3a84ea9cc404398
+  - name: cp.icr.io/cp/mas/coreapi:29.8.28-amd64@sha256:8648b4c9a045182690bb0dcac3df705a65df25a51a111a99547a59baf101f02a
+  - name: cp.icr.io/cp/mas/admin-dashboard:13.5.78-amd64@sha256:120598294a2426969cacc14d9e7dd341eda609dea08b2031ebb20dca2d688d66
+  - name: cp.icr.io/cp/mas/homepage:11.0.71-amd64@sha256:0d7d5723429e2b5e276e680c314850f20012865cbd90518a3693e1b9b1d12694
+  - name: cp.icr.io/cp/mas/navigator:11.0.69-amd64@sha256:6cccbe4135321a8055e2325ce9947b1795ee6715295b14a939bd0560ef846939
+  - name: cp.icr.io/cp/mas/usersync-coordinator:6.0.38-amd64@sha256:bd7686165ba7613d11c30604a4ec4d33b5bd21a33664c91ccd50ec85fc0358cb
+  - name: cp.icr.io/cp/mas/workspace-coordinator:2.7.110-amd64@sha256:9caa57eb00dea0a03e3fca94a27f9f746a87ab294b3e73273340de18e49a9686
+  - name: cp.icr.io/cp/mas/catalogmgr:3.4.80-amd64@sha256:b687e4f6562acc8d0acae9091b0460cc535478328d6f804c17b917a10949ef63
+  - name: cp.icr.io/cp/mas/catalogapi:2.7.93-amd64@sha256:3a706eb46feeb54af0d3f9f4af5abfb62e1badffa96d6a7a01b9678a1ae90d27
+  - name: cp.icr.io/cp/mas/mobileapi:7.1.96-amd64@sha256:bd124df640e27d23439029ec63d03b1ebd1c661e7475d409542420e21a6ba92b
+  - name: cp.icr.io/cp/mas/monagent-mas:1.11.28-amd64@sha256:e97aa313e95b9f265873675069232115ca3fa5ae28cbbe017f1aeaedb29a959c
+  - name: cp.icr.io/cp/mas/importuser:4.3.109-amd64@sha256:bef8b05cc756ab803b4e5695f4c219f019694c31bd31e6a2c49ef9c48ff45e34
+  - name: cp.icr.io/cp/mas/mas-mcp-framework:2.2.24-amd64@sha256:2e79700e63a3e243fb99de0e48aaa60dfa6cdda4693ed510b0a4c83d62eb511e
+  - name: cp.icr.io/cp/mas/datamodel-migration:3.0.94-amd64@sha256:e299216083ae9a52ad1a3025cb5d80e3be4319dc1bb3e6f1caf53c0653bd8b6c
+  - name: cp.icr.io/cp/mas/ibm-mas-entitymgr:9.2.11-amd64@sha256:bb5557817b16b26b830ab38a0ae6b3b46064d8ee1cd74cee3ac9ee484c06af77
+  - name: cp.icr.io/cp/mas/oidcclient-reg:2.6.65-amd64@sha256:52b6e9b0128481f7b946f774fb3d41520e3f77993fdd86a3a1250502ef6ba36a
+  - name: cp.icr.io/cp/mas/coreidp:14.0.48-amd64@sha256:2a2ec02dac5730905de9cf54aae40758a2dbc0a747b420317af973d23599f515
+  - name: cp.icr.io/cp/mas/coreidp-login:8.1.53-amd64@sha256:531fff19d793abfe1937198fbe3a76b33872d5f0a7255ecf69c442033d36987b
+  - name: cp.icr.io/cp/mas/alm-agent:1.0.14-amd64@sha256:e9741954360430204f48cfb697878bfa3f237efc8242caa524450dde05b67102
+  - name: cp.icr.io/cp/mas/milestonesapi:2.8.120-amd64@sha256:72e9546305ad3c164d2101b0489c8d8560feb4f5132ca03859352eb9821b5abe
+  - name: cp.icr.io/cp/mas/adoptionusageapi:1.20.50-amd64@sha256:fd640b8bcef59500540bc4a84b0b12aa0f0514f1c96fe83f71d6751b0381eec4
+  - name: cp.icr.io/cp/mas/adoptionusage-reporter:2.2.6-amd64@sha256:1f6d605cd66d9380057ce5aff356424c08d2ca2b4dce621ae90487f9978a96bc
+  - name: cp.icr.io/cp/mas/accapppoints:3.11.109-amd64@sha256:4afee864a819e9150471cfd77b8ad356516225c64f1859d2ae83342934dfc7d0
+  - name: cp.icr.io/cp/mas/adoptionusage-metering:1.6.45-amd64@sha256:8fd5a86ceca918141edffe57c9dc4ac0ab28e70b3e4812b625c87757da0a338c
+  - name: cp.icr.io/cp/mas/scimsync-agent:7.1.51-amd64@sha256:75500cb2187885624fb0ed46e57143d9e95e46e334d7a9289ad96c32e29ed13b
+  - name: cp.icr.io/cp/mas/scimsync:3.2.69-amd64@sha256:54b6615345b05bb3b511c2c53292c084cf585065559df3c2b3bc484986c19587
+  - name: cp.icr.io/cp/mas/sendmailapi:2.0.36-amd64@sha256:fc3ab94f56ba5a3f712ff461eea785ad5363c837b2697e94a3518ccb1b7f7d68
+  - name: cp.icr.io/cp/mas/mcpi-viewer:1.0.50-amd64@sha256:315115196c5f1342eb5316099541a6e4a783e2b5f238978996f796d32a0d38b9
+  - name: cp.icr.io/cp/mas/mas-autoscaling:1.1.237-amd64@sha256:3200dea847e24c94cd2bd9748712f6f952f7c7c92c70d8ad8cd0fb0a9f77a661
+  - name: cp.icr.io/cp/mas/graphite-configuration:2.5.60-amd64@sha256:d951d18f858a5012d71aa51f79cab4b96e1a75d111664f3b43e7dca4e7e53ea1
+  - name: cp.icr.io/cp/mas/push-notification-service:2.7.54-amd64@sha256:a0568669288b649bc55dd97877555d97dafe182fbce86664d7a8d49cdd940dd2
+  - name: cp.icr.io/cp/mas/licensing-sync:2.0.44-amd64@sha256:3b45fde569bd5f0723ce88967aeb6d8aa91dfa6d94ac05155f5c7bb08159d9cc
+  - name: cp.icr.io/cp/mas/licensing-mediator:4.5.35-amd64@sha256:fdceaca3712e013402b32143edacdd2f40b919a4d8fb8d18e5c38c6ff8c82faf
+  - name: icr.io/cpopen/ibm-mas:9.2.11-amd64@sha256:59d3fff1263b9e532b878e8939c24623e11b955462742b193a30b1841cb0e1f7
