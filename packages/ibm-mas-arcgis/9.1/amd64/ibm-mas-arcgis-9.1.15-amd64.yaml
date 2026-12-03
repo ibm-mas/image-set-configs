@@ -2,7 +2,7 @@ apiVersion: mirror.openshift.io/v1alpha2
 kind: ImageSetConfiguration
 mirror:
   additionalImages:
-  - name: icr.io/cpopen/ibm-mas-arcgis-operator-bundle@sha256:3bc9d28a59f4ec03495c96a210ea4ea1364f23a1ca47096181a0631e0cc25ab0
+  - name: icr.io/cpopen/ibm-mas-arcgis-operator-bundle@sha256:a4fdb3f28a3b1cd6d252101cb4ebcfd611a426147ba34129a393acb52ab68216
   - name: cp.icr.io/cp/arcgis/enterprise-admin:12.1.0.8415@sha256:593dec95b9ca8e9ef24eaaa60b5773c7a8aecfa43f315f6dd862ae060eb948de
   - name: cp.icr.io/cp/arcgis/enterprise-admin-tools:12.1.0.8415@sha256:7600c813234b7a69f407942527547e5342034328ad953fa711aa9c6295f1e3ab
   - name: cp.icr.io/cp/arcgis/arcgis-busybox:12.1.0.8415@sha256:976ae32f9b39e3c58af909be4c3b3d24a44e40a1a61b0e383776b05c291ecc5b
@@ -43,5 +43,5 @@ mirror:
   - name: cp.icr.io/cp/arcgis/arcgis-nginx-web:12.1.0.8415@sha256:38b408a530bbf3a4f4ebbfe9f1077545e195d6e89ff56c4f71c2fb166cece753
   - name: cp.icr.io/cp/arcgis/webhook-processor:12.1.0.8415@sha256:b70bad7a821f809ba038ab5ef8980478bef4f01719bf4dad81f91304c2352a30
   - name: cp.icr.io/cp/arcgis/workflow-manager:12.1.0.8415@sha256:dbf588e8231165bafa3ad1bc43e6df6db0ebaa91873f1131499d55ef8dcef9ab
-  - name: cp.icr.io/cp/arcgis/ibm-mas-arcgis-ws:9.1.15@sha256:410d98f57191b808374f2cca9af2490f567774c8d66cc9d754c419f1e65848fa
-  - name: icr.io/cpopen/ibm-mas-arcgis:9.1.15@sha256:999c48c0da6444380fb3c0ed0bc3a78ba852bce177b2b0728696c096a007cc11
+  - name: cp.icr.io/cp/arcgis/ibm-mas-arcgis-ws:9.1.15@sha256:10857f2331c6b75f833eba7ba1e41376702bc5f04622832791a0b1725e587fb0
+  - name: icr.io/cpopen/ibm-mas-arcgis:9.1.15@sha256:5686db007cfb73f800f5ffef3fd2a84ddf2dc87975303d8123e2c8a5d4d87b01
