@@ -1,0 +1,42 @@
+apiVersion: mirror.openshift.io/v1alpha2
+kind: ImageSetConfiguration
+mirror:
+  additionalImages:
+  - name: icr.io/cpopen/ibm-mas-operator-bundle@sha256:119c74a53ebf4756548dfc21772cc6456581bf36344f0f2d5d76d8a45de18a4e
+  - name: cp.icr.io/cp/mas/ibm-mas-suite:9.2.11-s390x@sha256:de59aec3e807ed76515eafd2571f3098d24cbd91465d4fa8d2f5ced8e0abbee4
+  - name: cp.icr.io/cp/mas/kubectl:5.0.52-s390x@sha256:35a5683855bc5ddb87212ed465485f3ba93dd5ca9aa720b844fd5dc12c4e0887
+  - name: cp.icr.io/cp/mas/ltpakeys-generator:3.4.15-s390x@sha256:8abf9d7e24dc5261b4b34e5b33aa081546450e04239aacf2d0b955f847521a92
+  - name: cp.icr.io/cp/mas/internalapi:14.4.12-s390x@sha256:cc8564bebcae8e19881b5e4f9dd6b4af0cab7e8456216619cd41e8066c3461ae
+  - name: cp.icr.io/cp/mas/coreapi:29.8.28-s390x@sha256:c38a1e2b61273a7b8b7b2d4e78298d6616925c9eaa2ab13b63c5e154f53cff25
+  - name: cp.icr.io/cp/mas/admin-dashboard:13.5.78-s390x@sha256:8fa7469b811b286dc7880c4e5c9bdb3f2e05f1f9a0d0c32858958d564b2d8445
+  - name: cp.icr.io/cp/mas/homepage:11.0.71-s390x@sha256:bad337a21bc01d3a106c13bf9a78dd1464b28fc47da9c617214dfc940b65a46f
+  - name: cp.icr.io/cp/mas/navigator:11.0.69-s390x@sha256:eec6f781d0083f5185ec9849bfb5f16e23e300f35e1d4de968f96ce560d28a24
+  - name: cp.icr.io/cp/mas/usersync-coordinator:6.0.38-s390x@sha256:625fb91bcfc62c82d1dae3448d34586984a11882f4d55645b112cb2bddf69bf9
+  - name: cp.icr.io/cp/mas/workspace-coordinator:2.7.110-s390x@sha256:5bb400f23272595259548347a6a4004d8f59b5c8da5634c20d9af6a330a35388
+  - name: cp.icr.io/cp/mas/catalogmgr:3.4.80-s390x@sha256:b0aafe00b3b090cd84b1d1e7c72e6170573a33e7e4485844b2be45f7fd64e762
+  - name: cp.icr.io/cp/mas/catalogapi:2.7.93-s390x@sha256:309df2631c2a5bc42f3d6696e1c65d973842285a841b2c747d25eab05e2b6297
+  - name: cp.icr.io/cp/mas/mobileapi:7.1.96-s390x@sha256:20cdf0ec8058bfc6508b7eea1a1eb432b2b86f5228f94f299eee62056f6e6983
+  - name: cp.icr.io/cp/mas/monagent-mas:1.11.28-s390x@sha256:afc759c3c4a8fb4f5cc4523a41f5e7b387d1ec1cc3e192ee016f9ee5e4fa0d5c
+  - name: cp.icr.io/cp/mas/importuser:4.3.109-s390x@sha256:33e04c1c86992d90e014d11195fb1deb4834e1e676800e52cfdfb82907ddd4f9
+  - name: cp.icr.io/cp/mas/mas-mcp-framework:2.2.24-s390x@sha256:16f5c2a4fa75d33cc5b5805e80acfb04adb6c69fbf608c30dbde97a1a303b224
+  - name: cp.icr.io/cp/mas/datamodel-migration:3.0.94-s390x@sha256:07c26b170f6823d1762608cee5f3a3276cf927073b42f40f1755ed4f2865b558
+  - name: cp.icr.io/cp/mas/ibm-mas-entitymgr:9.2.11-s390x@sha256:7ae5657a047e18f7e91aa15a8af0e05703b93ffafd5bbef537c8839692fc965a
+  - name: cp.icr.io/cp/mas/oidcclient-reg:2.6.65-s390x@sha256:a0158f9c07b1f0b0ece3b5fec33bc65a39e4053bdc00aa9a32f482fa77da7b5f
+  - name: cp.icr.io/cp/mas/coreidp:14.0.48-s390x@sha256:13d5ce5f248ac4f74f2473eca37519ff829920cd30ca6b4a6a5f61d8f8f7b25d
+  - name: cp.icr.io/cp/mas/coreidp-login:8.1.53-s390x@sha256:4d1ea6c9dd47ff4067297a5a5963b16189088fb4806746f4758444f5186dd170
+  - name: cp.icr.io/cp/mas/alm-agent:1.0.14-s390x@sha256:96da4121da205a6aa5e52333116ef37a569261137c419066dcb4b98cc79c001a
+  - name: cp.icr.io/cp/mas/milestonesapi:2.8.120-s390x@sha256:108f7b74fc18289ac49070dab67e6f4e8073115a0e0633be57220f926bf26733
+  - name: cp.icr.io/cp/mas/adoptionusageapi:1.20.50-s390x@sha256:d8537bf455fb19db5c66f105b4f06a4c5760eaed3d4c2a06c2ca127faf160b32
+  - name: cp.icr.io/cp/mas/adoptionusage-reporter:2.2.6-s390x@sha256:f22516af1ca31e9775bd2139d5abc24d2564d9783f0d4ab9c27918a2e950d555
+  - name: cp.icr.io/cp/mas/accapppoints:3.11.109-s390x@sha256:6d2be911d7b31fd198349304702239ed5f019f6b26d411b0e3e491a17d6806f8
+  - name: cp.icr.io/cp/mas/adoptionusage-metering:1.6.45-s390x@sha256:9b2125611f7ed73a0081f68a42cc9cbdc225ac6a8c7ed0c7651d41d148e6c1f7
+  - name: cp.icr.io/cp/mas/scimsync-agent:7.1.51-s390x@sha256:0bdbc2f725c0c0f8bf54bee5d82ed169d2a6331a064ccd7fef48a3b308bb0003
+  - name: cp.icr.io/cp/mas/scimsync:3.2.69-s390x@sha256:05df2e7c79ff57f940999983b9d156071b92a91baf89ab80d46d4f7c8a7cad8f
+  - name: cp.icr.io/cp/mas/sendmailapi:2.0.36-s390x@sha256:2b82bb96ffee4d365e733fd30d71c5f48297097dfc8fb035560a050e0c0d039f
+  - name: cp.icr.io/cp/mas/mcpi-viewer:1.0.50-s390x@sha256:38ad31868ff9d1820e78befbdd6c144b5c7901cbdc02668cea8abed2435c41db
+  - name: cp.icr.io/cp/mas/mas-autoscaling:1.1.237-s390x@sha256:0d2b60d1b6164b932c2714414aa35e0d0aa5da76954d4f9ebf636236ad311979
+  - name: cp.icr.io/cp/mas/graphite-configuration:2.5.60-s390x@sha256:48c1cfb3bdb7f121a26c9fdbdee44e9b8720a6516d434d4fa0fb63abb273dad5
+  - name: cp.icr.io/cp/mas/push-notification-service:2.7.54-s390x@sha256:4e55864b0f68127543607fdd3148045dd11addd765208624b07fd124d5680e8d
+  - name: cp.icr.io/cp/mas/licensing-sync:2.0.44-s390x@sha256:c965ef686994497c1c8428f62b18b7ef509ef45bd93c1d5c516a204dae073863
+  - name: cp.icr.io/cp/mas/licensing-mediator:4.5.35-s390x@sha256:d58f16e5b913880f6353cda185b7400936a2394e58ddf1acb0e3fc7fdd8fa001
+  - name: icr.io/cpopen/ibm-mas:9.2.11-s390x@sha256:ba0308b19b4564dabc3c75c7bf4eae849da38416a8bcec12bee389c8f51aeb42

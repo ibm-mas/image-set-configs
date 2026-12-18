@@ -1,0 +1,37 @@
+apiVersion: mirror.openshift.io/v1alpha2
+kind: ImageSetConfiguration
+mirror:
+  additionalImages:
+  - name: icr.io/cpopen/ibm-mas-operator-bundle@sha256:377e6e6c4a04990e32f8b7ed99fe7f769ebd88921c52364be560ed02a40084a6
+  - name: cp.icr.io/cp/mas/ibm-mas-suite:9.0.37-ppc64le@sha256:2506a391c832d4b69b995b7f498fd2cf66275675c861d7268c00019ec8f3e29e
+  - name: cp.icr.io/cp/mas/kubectl:4.2.57-ppc64le@sha256:286e9c66183402f5b55d71daeb0f79e786cc3093b6a082d6f869a908e5d0b002
+  - name: cp.icr.io/cp/mas/ltpakeys-generator:3.4.18-ppc64le@sha256:3e490237e4a77cbc0573dfbe08ca5c4092fa4f5b41591d083fabddd401b080e0
+  - name: cp.icr.io/cp/mas/coreapi:24.9.171-ppc64le@sha256:f84bf94fd7e384afea642a503235be57f2e6f4792548917bcfe65cdb26c0b3ca
+  - name: cp.icr.io/cp/mas/internalapi:9.14.145-ppc64le@sha256:0913cb7a78ac74914fcba65dfd3f3cbc0f3eabda44ac4ec63ce8b0567de729a6
+  - name: cp.icr.io/cp/mas/admin-dashboard:11.12.168-ppc64le@sha256:1a4fc5a9b6826a0de10887fc25c8da880d320d601bc615dcc190eb942c016b6a
+  - name: cp.icr.io/cp/mas/homepage:9.3.81-ppc64le@sha256:d67ab4c34f6f47285a4f932c608f29cb7185efbcc0d1ef92f0f5493f564cac68
+  - name: cp.icr.io/cp/mas/navigator:9.3.86-ppc64le@sha256:86bc1cb9ebe81dcf1b4bc6825e54f23d6b8da1924d1ae943fbcbbfffd49a2c1f
+  - name: cp.icr.io/cp/mas/usersync-coordinator:3.4.92-ppc64le@sha256:850755d71ecd536071c68c2f3881e2b2f015e5d3e0cb8f77ce517afd07a7c582
+  - name: cp.icr.io/cp/mas/groupsync-coordinator:1.6.113-ppc64le@sha256:1ef1d04273818e9483229123f6416c2a9474a671377375e5210ebe1280c83d29
+  - name: cp.icr.io/cp/mas/workspace-coordinator:2.7.116-ppc64le@sha256:5754586d463c9d19a75472040b8b32c4a87adc78b3bc83a8b1995f4145fd09f3
+  - name: cp.icr.io/cp/mas/catalogmgr:3.4.84-ppc64le@sha256:1dcae3f4ef3e361662bd5f62e014b1021fae1571169387a0211764dddb730eea
+  - name: cp.icr.io/cp/mas/catalogapi:2.7.97-ppc64le@sha256:bc0c8c69c92603ebd8ae800b798d25582f48efc4be355c58ce7d0952b98f55db
+  - name: cp.icr.io/cp/mas/mobileapi:6.5.294-ppc64le@sha256:4d08ebf2f98fb5b9035f84dc47b52c022aee69728b664cdb016812f330c89265
+  - name: cp.icr.io/cp/mas/monagent-mas:1.11.33-ppc64le@sha256:a2ab6a1dc07299428049cfd98beca9a166516db169fd12823b2aefa790eee96f
+  - name: cp.icr.io/cp/mas/importuser:4.3.112-ppc64le@sha256:426d72300bfd5c703c2b4013d649ea60e26f4c426c6d9f3c25a5b7f0d6d1eef5
+  - name: cp.icr.io/cp/mas/ibm-mas-entitymgr:9.0.37-ppc64le@sha256:70a0ceb4ad6afdf18c15a5d0c2358faf0fa8bae9f99b2b6a565049b23fb1da63
+  - name: cp.icr.io/cp/mas/oidcclient-reg:2.5.98-ppc64le@sha256:6f4feef35b6afd06f65026da6c9cea7ba699de5e4735ceaaacc2bc268c283dee
+  - name: cp.icr.io/cp/mas/coreidp:9.2.90-ppc64le@sha256:491bfc651ea9e1c4b950b0cdd3a4fb924e56e69d829585b26a1edd0801a909fc
+  - name: cp.icr.io/cp/mas/coreidp-login:5.1.165-ppc64le@sha256:bc427417b4031977f9cefb7f4e8b7824b535c8dcc2770316e00a9fdd9e871073
+  - name: cp.icr.io/cp/mas/milestonesapi:2.8.125-ppc64le@sha256:0ea553129bda008fd3b3c8f5e89125ad9291cfd894d6538de771c2d6b0fb8467
+  - name: cp.icr.io/cp/mas/adoptionusageapi:1.16.120-ppc64le@sha256:c8a8e428cf35e7f5d8dabde72683bb3066695e8c618d32761b2e1eb200808fe2
+  - name: cp.icr.io/cp/mas/adoptionusage-reporter:1.14.89-ppc64le@sha256:3f7ebc5cdfcb121c141532651aef4c8ff4eba5920ef249fac6db04698f5e5318
+  - name: cp.icr.io/cp/mas/accapppoints:3.10.87-ppc64le@sha256:6ab818a78968ebc46343514365b934df2dd963c5f0e532487ca3830333730f8f
+  - name: cp.icr.io/cp/mas/adoptionusage-metering:1.4.107-ppc64le@sha256:4443d34afd534b6bff35c1b9678b1c8c71fa063a22f708890a74b0fb3c3a9c68
+  - name: cp.icr.io/cp/mas/scimsync-agent:5.4.92-ppc64le@sha256:285ec5ee680f3ac7a1ead03ad6855e8fb43a95de41c47297cf5e5d8516fa903b
+  - name: cp.icr.io/cp/mas/scimsync:3.2.71-ppc64le@sha256:54a857918e4aa451df017883c1e783c594468ecf340b3c3ff71d9dbcb2499c48
+  - name: cp.icr.io/cp/mas/sendmailapi:1.17.114-ppc64le@sha256:38ae58424898a7b8d5e3e2731c88a4eca65ff283344b8cd8392026bd2416acf9
+  - name: cp.icr.io/cp/mas/push-notification-service:2.5.50-ppc64le@sha256:ec47018d6e78e3d758ddc09181b83b383277b8b7baac367df67076d3d78b82e7
+  - name: cp.icr.io/cp/mas/licensing-mediator:4.5.40-ppc64le@sha256:edb3eff6efa5f589dbcc513566e6adc184144997d93535ba52305dbbeb795118
+  - name: cp.icr.io/cp/mas/licensing-sync:1.3.77-ppc64le@sha256:6e0b1132ab00d6a53228aed68bb09be633d536760fdfebac203e4cbb991d0fc3
+  - name: icr.io/cpopen/ibm-mas:9.0.37-ppc64le@sha256:20064feedceed75b3259dac2550cf5ad62f98dec689fa7587c8d6ed66a7345a2

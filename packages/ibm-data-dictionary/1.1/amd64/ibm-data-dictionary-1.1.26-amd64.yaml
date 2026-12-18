@@ -1,0 +1,11 @@
+apiVersion: mirror.openshift.io/v1alpha2
+kind: ImageSetConfiguration
+mirror:
+  additionalImages:
+  - name: icr.io/cpopen/ibm-data-dictionary-operator-bundle@sha256:409dfd9370e1a3acb2b98e32ccc90dd36701a93b8a5aaf54de40b51f1dfb9bee
+  - name: cp.icr.io/cp/datadictionary/kitt-v3-router:3.3.69@sha256:02edb2c5f0b770c649d62e56cb03560f3741958861785b20b38a03468d539370
+  - name: cp.icr.io/cp/datadictionary/kitt-v3-user-store:3.3.69@sha256:f701985793e10763f21ae04a929b325ee3694dea30e3ea6478969302a1cc7736
+  - name: cp.icr.io/cp/datadictionary/kitt-v3-graph-service:3.3.69@sha256:158bd487b28e01806331a3ff39147a80d7c76be67438a68d8257f784a717d432
+  - name: cp.icr.io/cp/datadictionary/kitt-v3-series-store:3.3.69@sha256:a1bb0d106fc21ec53c4ddfe863ff31e28b85aab6ffa3028436d50ecba40211d9
+  - name: cp.icr.io/cp/datadictionary/kitt-v3-maximo-connector:3.3.69@sha256:52100e2c8ff4f797e94ff900917772c3fbe965612e6e9a257e3f9acecb3b0adb
+  - name: icr.io/cpopen/ibm-data-dictionary:1.1.26@sha256:e413a8018fb83c2c95311bc298518e35ecca00a9fa6527ad2f8cd5cb1ff0ddd2

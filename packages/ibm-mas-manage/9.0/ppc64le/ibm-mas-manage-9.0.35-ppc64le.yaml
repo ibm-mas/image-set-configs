@@ -1,0 +1,45 @@
+apiVersion: mirror.openshift.io/v1alpha2
+kind: ImageSetConfiguration
+mirror:
+  additionalImages:
+  - name: icr.io/cpopen/ibm-mas-manage-operator-bundle@sha256:e4e3c3c27f64c4e65775337512df128b282d4c9056472fa513d3397144b543bb
+  - name: cp.icr.io/cp/manage/healthext-model-engine:2.0.28-ppc64le@sha256:b9a7037f1487357c45789a1af783118d0d45ed87c3b0c137d8eb8819812bccd5
+  - name: cp.icr.io/cp/manage/health-aio:9.0.98-ppc64le@sha256:16c28dfb3cde1093bcb5d41a010070c9865497e31aa71aec15149c998df193d0
+  - name: cp.icr.io/cp/manage/image-stitching:1.1.116-ppc64le@sha256:8b809a46ea1e807107c094f01b16fff4fd2d955bd946528d549a7da3005ab657
+  - name: cp.icr.io/cp/manage/icdslack:1.0.28-ppc64le@sha256:4c743acae21fbcde725ea8922be335a95b4164b090fba503dc3158e84d7192b6
+  - name: cp.icr.io/cp/manage/ibm-mas-manage-primary-entity:9.0.35-ppc64le@sha256:4ed72621a3fb28cf1328946048ac3e1a47d1d78aff2e4c8768f295a0d4c0bc9c
+  - name: cp.icr.io/cp/manage/ibm-mas-manage-acc:9.0.35-ppc64le@sha256:7de733ef18338d435b2a3a86b40acc3a4e1ad9802e68486bc567c978a951c8a9
+  - name: cp.icr.io/cp/manage/ibm-mas-manage-appstatus:9.0.35-ppc64le@sha256:2cdfe58f1335155d558e081ae8a0ccf391189d329509d6e378a511ab549c802e
+  - name: cp.icr.io/cp/manage/ibm-mas-manage-bdi:9.0.35-ppc64le@sha256:e4b7ce011cdb17cb3a14837573128fbca24936cf92c7665e080e15c676b9733e
+  - name: cp.icr.io/cp/manage/manage-groupsyncagent:1.2.96-ppc64le@sha256:73905fc5466264f43d24a4ad12267a2378701f0901b70a1c23bab7fced4a79ea
+  - name: cp.icr.io/cp/manage/manage-usersyncagent:2.3.92-ppc64le@sha256:7382fef12b4f65a59e074ddcc9eb15b0571fa40c44797d9a3f74558d567a1329
+  - name: cp.icr.io/cp/manage/ibm-mas-healthext-ws:2.0.52-ppc64le@sha256:16115a1f76ad0a0611ec52e9cb572c531e3f48ac89c9b3f59448c94eb6f8664c
+  - name: cp.icr.io/cp/manage/ibm-mas-imagestitching:1.1.51-ppc64le@sha256:053f2fa606a7069d93ce5ea1942fbe875ef56c7d0d402d85e3fd5a1a6beded54
+  - name: cp.icr.io/cp/manage/ibm-mas-slackproxy:1.0.30-ppc64le@sha256:046e26587ce2b1813d31e5ce2e7dcc19ab54e3e802bfd66b83d6eb9af3e7f3a9
+  - name: cp.icr.io/cp/manage/ibm-mas-manage-ws:9.0.35-ppc64le@sha256:e93e05889ddee28e0dd1970eb3ae67eec5a6f6e851487f1141ab11ee2e05f0a1
+  - name: cp.icr.io/cp/manage/bdi:9.0.27-ppc64le@sha256:f68c3b5092cb94a81a4dda3d858ddf94bb7786550007b44c10619d7d98670394
+  - name: cp.icr.io/cp/manage/ubi-wlp-jms-manage:2.2.24-ppc64le@sha256:9bbee731e50aad18ac6c348def5c18d0604f7f79db4314f2ec5aaad01b75d2ec
+  - name: cp.icr.io/cp/manage/extension-acm:9.0.122-ppc64le@sha256:752b890ba1c553bce55cce431b0182bb50e9470164de6e036a436c48c3e4231c
+  - name: cp.icr.io/cp/manage/extension-aviation:9.0.50-ppc64le@sha256:92ad5b6d9bf383427ec50834c37d2466110156706db2e629350516d34cc7e84a
+  - name: cp.icr.io/cp/manage/extension-civil:9.0.101-ppc64le@sha256:3a6e8cc4b607e18af623a90532819d5f5f5c8e58c76e911e81ecf229d2216202
+  - name: cp.icr.io/cp/manage/extension-envizi:9.0.5-ppc64le@sha256:6ee5900264c48253d19885bfad4a2ac5a4f5bd17a85d030c69b87a5bc633da5e
+  - name: cp.icr.io/cp/manage/extension-health:9.0.98-ppc64le@sha256:3bd544fb9e2858eba9526e972d3bf58b6e72a01874226143e51309351758c725
+  - name: cp.icr.io/cp/manage/extension-hse:9.0.29-ppc64le@sha256:b91bcaae9ab98e1dae56e200d6ae3cee0876e2f4402eb30e0e19568a0817a4ff
+  - name: cp.icr.io/cp/manage/manageadmin:9.0.430-ppc64le@sha256:c4ce1ed524b8890b1cb6fe22f0f82a2e329cc67b56683206bac8315cf191a5e0
+  - name: cp.icr.io/cp/manage/ubi-wlp-manage:3.2.36-ppc64le@sha256:6fb2cc484dd097dc7018a264e0a3f947f331256a5f6bd6a364c8e94dabc7732e
+  - name: cp.icr.io/cp/manage/extension-nuclear:9.0.18-ppc64le@sha256:ad28dc6b7f3e4db6452be7b0510cf45582b2860ee68449410d80281f6e2a3d7f
+  - name: cp.icr.io/cp/manage/extension-oilandgas:9.0.29-ppc64le@sha256:c6eee958f7d01fbd00b1676355f08a8595a31cb871308d018a9d3fea4c779282
+  - name: cp.icr.io/cp/manage/extension-oracleadapter:9.0.5-ppc64le@sha256:41a166c49f76d81ac526a67dadda52c94fb376184d1679353144b52f278f2b8c
+  - name: cp.icr.io/cp/manage/extension-sapadapter:9.0.5-ppc64le@sha256:d7da98da875ad28fcbb55b58bcb3cab5a592ccba6b5a44e99b056e683313fd88
+  - name: cp.icr.io/cp/manage/extension-serviceprovider:9.0.24-ppc64le@sha256:15e2adeda3e9a271ea587afec7dc241f9ec2a04d83199da8c5c3065baea334a3
+  - name: cp.icr.io/cp/manage/extension-spatial:9.0.45-ppc64le@sha256:4248a7d3c8f9a1314b46fca8391e7debaab549527c15c1ea884e0b517b3a32dd
+  - name: cp.icr.io/cp/manage/extension-strategize:9.0.117-ppc64le@sha256:02a1014e8d6ad8ae032ab6911d4e77bf8c525138799ea687f873996f4e21f118
+  - name: cp.icr.io/cp/manage/extension-transportation:9.0.38-ppc64le@sha256:0f8caa693948367a8ecaba27af3c4cdce1756546ae10105f11cb9283d4e96f8b
+  - name: cp.icr.io/cp/manage/extension-tririga:9.0.5-ppc64le@sha256:a404b1a862a164f8d45dfad5884ef1c891a31153b4a9509fe9690bce89ccbe79
+  - name: cp.icr.io/cp/manage/extension-utilities:9.0.30-ppc64le@sha256:05206f1d45d5a744ca6bdaec8ba5dabb2d4c346450c489f8e0604ebf9fe1efdd
+  - name: cp.icr.io/cp/manage/extension-workday:9.0.15-ppc64le@sha256:f32a58eed16600c0c78c745a48a65d1a9c5c2b6ec648658622780eaf109d68c1
+  - name: cp.icr.io/cp/manage/monitoragent:4.1.64-ppc64le@sha256:b9c56d10aae64c6977a5996ad520db15046cde646b2b612952da00dd9bd53c4e
+  - name: cp.icr.io/cp/manage/maf-tools:9.0.34-ppc64le@sha256:462edfb9e11e78d8512b570006221854da9f0535cc3c6f9fda01eb65cc760777
+  - name: cp.icr.io/cp/manage/maxloader:9.0.43-ppc64le@sha256:cb8b54b3fd52bb453e50ffa58ababcf79e4262c671a94667a47329f5d091e73b
+  - name: icr.io/cpopen/ibm-mas-manage:9.0.35-ppc64le@sha256:1d59f5c2f9b7e2b1545ac6572c12c8aa0fc459fd39b92c42a650774528fba78e
+  - name: icr.io/cpopen/ibm-mas-manage-webhook:9.0.35-ppc64le@sha256:b802408049b147b50dd4ae997c21f317c0a545910986dce5f94c769582d73b6f
