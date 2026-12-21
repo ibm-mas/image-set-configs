@@ -1,0 +1,9 @@
+apiVersion: mirror.openshift.io/v1alpha2
+kind: ImageSetConfiguration
+mirror:
+  additionalImages:
+  - name: icr.io/cpopen/ibm-mas-predict-operator-bundle@sha256:8c839f9416e264237ae6b7ef7a70603922e022ee66d0180c1201706b7a3533d9
+  - name: cp.icr.io/cp/predict/ibm-mas-predict-ws:9.0.21@sha256:3b2a293a5caddc6f7822dd87881f2009bc446bbc2bf645ce8cfe6966749d04cc
+  - name: cp.icr.io/cp/predict/explainability:1.7.26@sha256:37f12ece50954e837ed605eac46c9b39fddef6ca8dfbe5928b49596f1d773371
+  - name: cp.icr.io/cp/predict/predict-api:6.0.33@sha256:9213d4215cc46c1fb82fe758e9e690fa04d4e8220be548ba4f698b5711e7549f
+  - name: icr.io/cpopen/ibm-mas-predict:9.0.21@sha256:0f40dd2518dfdc339f6c7ddac6bacb6fcedc3eab3c4b60f97b8f2424dd136405
