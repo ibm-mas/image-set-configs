@@ -1,0 +1,10 @@
+apiVersion: mirror.openshift.io/v1alpha2
+kind: ImageSetConfiguration
+mirror:
+  additionalImages:
+  - name: icr.io/cpopen/ibm-mas-facilities-operator-bundle@sha256:5fe2cb8d6d86502f5fb15fc2f0c13bc64a70fa881d6bb52105fa1b147148d0ce
+  - name: cp.icr.io/cp/facilities/ibm-mas-facilities-ws:9.1.18@sha256:90710b3fe7d9e5cf98c515fdf7f625f2634f10fdb63872eb7d9fe4f648af70a2
+  - name: cp.icr.io/cp/facilities/usersyncagent:1.0.10@sha256:3704d64613edb4a063912cdb43b5069adf22cf95859295075ade81d53ccb44d7
+  - name: cp.icr.io/cp/facilities/datainit:9.1.21@sha256:a0602073d8b794578da153187cda6c382c66679dfbbd97ee1e1456e75dba7d5a
+  - name: cp.icr.io/cp/facilities/platform:9.1.20@sha256:37e27e9f741121d3aefaa93807a22aea57bf576b70e4a6f367337e5fe7cf248b
+  - name: icr.io/cpopen/ibm-mas-facilities:9.1.18@sha256:bb5e0f877fc344498661693baa975dfc6bdc00a1eeb31e1b26460cbfaff3cd03
