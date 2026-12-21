@@ -2,6 +2,6 @@ apiVersion: mirror.openshift.io/v1alpha2
 kind: ImageSetConfiguration
 mirror:
   additionalImages:
-  - name: icr.io/cpopen/ibm-sls-operator-bundle@sha256:176d6f7a5770d45d0123cefc0ca8bc9ab3e28644299fe256f1299c2f034d31e0
+  - name: icr.io/cpopen/ibm-sls-operator-bundle@sha256:867b847349c5e7ca34fd276de8ef209438a930f414b7c254006a090e81543754
   - name: icr.io/cpopen/ibm-sls/api-licensing:7.8.69-ppc64le@sha256:7c5f9aecd51d513f9f3d73523ebeccceda79527870f02345004815b8b7679730
-  - name: icr.io/cpopen/ibm-sls:3.13.5-ppc64le@sha256:0b054509f6ea8ae6507e93db2932be78e190584fe4f3a1a5403d21a5d0a91378
+  - name: icr.io/cpopen/ibm-sls:3.13.5-ppc64le@sha256:f3cad78e50aa2d907bbe4e45220f758e466e5b4366fb61ad165009a12b08182a
