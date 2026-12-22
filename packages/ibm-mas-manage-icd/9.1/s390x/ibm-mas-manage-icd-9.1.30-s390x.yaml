@@ -1,0 +1,5 @@
+apiVersion: mirror.openshift.io/v1alpha2
+kind: ImageSetConfiguration
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/manage/extension-icd:9.1.63-s390x@sha256:3f10cfca6f05af03003a9aee0ab7a5c5272fcdf935ff511ab5a76f31d66f49cf
