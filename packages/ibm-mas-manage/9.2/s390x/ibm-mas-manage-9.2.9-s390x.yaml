@@ -2,7 +2,7 @@ apiVersion: mirror.openshift.io/v1alpha2
 kind: ImageSetConfiguration
 mirror:
   additionalImages:
-  - name: icr.io/cpopen/ibm-mas-manage-operator-bundle@sha256:e2a35e47a20d131ca4335cf910598b0d4710ac8932002b68f2f379291078a38c
+  - name: icr.io/cpopen/ibm-mas-manage-operator-bundle@sha256:9ede4233ec9bff8d8fc2ad16284b31efe7f811a26be6e8ae3cf1e666b34fa03f
   - name: cp.icr.io/cp/manage/healthext-model-engine:2.2.21-s390x@sha256:2569c4fc4d55b1f93f683fa4ddea92f1d303295129d56180bd739e732787a1e1
   - name: cp.icr.io/cp/manage/image-stitching:2.0.35-s390x@sha256:35d59e8846f0ccc317dafe5c718db0b005fc77e2d5764f9544c5e6b7bd641ba4
   - name: cp.icr.io/cp/manage/image-stitching:2.0.35-s390x@sha256:35d59e8846f0ccc317dafe5c718db0b005fc77e2d5764f9544c5e6b7bd641ba4
@@ -14,17 +14,17 @@ mirror:
   - name: cp.icr.io/cp/assist/ema-redis:2.2.25-s390x@sha256:09b3b7f72616134809feaa2e3395bd2234383520e05edb354f38c48cf058fd51
   - name: cp.icr.io/cp/assist/ema-haproxy:2.2.25-s390x@sha256:07410fe0e62e4fb40d54a318b23af1a2ceba12405ed6074b4547ecbaa8fb7fc0
   - name: cp.icr.io/cp/assist/ema-common-util:2.2.25-s390x@sha256:9770bd3541293e423fae51eaa1916de993aefd4fd8b8e8a8cd17cb5181f06907
-  - name: cp.icr.io/cp/manage/ibm-mas-manage-primary-entity:9.2.9-s390x@sha256:ed39e5cb5c8134bca2d8536b671dcdcb071771592eb59dcb49a89aa0d11d6a72
-  - name: cp.icr.io/cp/manage/ibm-mas-manage-acc:9.2.9-s390x@sha256:0a37c816bd7274f8a665e951a470c35c8cd44a255d584fc3cfb311a0cfa35251
-  - name: cp.icr.io/cp/manage/ibm-mas-manage-appstatus:9.2.9-s390x@sha256:63b3a5d1716d3bca06ecf19bd59c7fe1a02fc122b7d41fd501b379d6d068918c
-  - name: cp.icr.io/cp/manage/ibm-mas-manage-bdi:9.2.9-s390x@sha256:fc64ebb3d75f71c4234b7e9b49383b8fb7de217fa121d3d7ed13ded29d6e1071
+  - name: cp.icr.io/cp/manage/ibm-mas-manage-primary-entity:9.2.9-s390x@sha256:1be2b4616c8e0ffc88cf1de942ecd84f744d80c8a988b5afcec62b03abf91c54
+  - name: cp.icr.io/cp/manage/ibm-mas-manage-acc:9.2.9-s390x@sha256:53e2dc2302999a47b52f87cf2eb926f010131360ad0be8ea8087e7e29aee363a
+  - name: cp.icr.io/cp/manage/ibm-mas-manage-appstatus:9.2.9-s390x@sha256:9c0fefc7af563897de1e6254af2f808604d7cd007e929774d5c0f9665645f9be
+  - name: cp.icr.io/cp/manage/ibm-mas-manage-bdi:9.2.9-s390x@sha256:5b11130593ec1ee1d773df62df730430cb1144cce4db1aee0efb3ad6d0edeada
   - name: cp.icr.io/cp/manage/ibm-mas-aipoptimizationext:2.0.29-s390x@sha256:41986feea57c4008a7010c13fd4f90debfc0e0951cbdbdaed7932e41cfe2789e
   - name: cp.icr.io/cp/manage/ibm-mas-collaborateext:1.0.24-s390x@sha256:c9726a98bfbf2c8c661d7379acdc491b15bc88578edf978d8240d03e88b55fa6
   - name: cp.icr.io/cp/manage/ibm-mas-healthext-ws:2.2.30-s390x@sha256:1f6f8a9a6e4093eabb910d6c0231e9ce08cf8801025974fc2695235774b44e65
   - name: cp.icr.io/cp/manage/ibm-mas-imagestitching:2.0.62-s390x@sha256:ae1ba366783ace88db3b98382753f83db458f7b560ff262a2bf2aa9ca5cfc0bf
   - name: cp.icr.io/cp/manage/ibm-mas-kafkaimageprocessor:2.0.62-s390x@sha256:5b24784ed683b14b2d9f9c747924e9b6671f17b258aa54defbfef268d9c680c4
   - name: cp.icr.io/cp/manage/ibm-mas-slackproxy:9.2.38-s390x@sha256:116d9e4cc2ddab065adab348351e7d5c1250de604e7335dd92d416d89ac42621
-  - name: cp.icr.io/cp/manage/ibm-mas-manage-ws:9.2.9-s390x@sha256:6fc18416ce11946323ecc0b58f98b71d8e2e839b4c21dbfefa81845712610da0
+  - name: cp.icr.io/cp/manage/ibm-mas-manage-ws:9.2.9-s390x@sha256:9740c473e0b3c4ec4fbc34c39d5b237286b23b234e2b3de8e9bc0032a76bc9ed
   - name: cp.icr.io/cp/manage/bdi:9.2.41-s390x@sha256:67e9126a192c2a380c74b80807cb6bbe830d1be40b08a5654e66f9c2c2745aae
   - name: cp.icr.io/cp/mas/ltpakeys-generator:3.4.18-s390x@sha256:7926d94eb4a26c58ee93e730b9d6c38eb953eb9d8374ab82a928017b29f2995b
   - name: cp.icr.io/cp/manage/manageadminfoundation:9.2.284-s390x@sha256:74230abc55c0e1ea061d8b1c57929d65164111452d816c5cd591ae2e19104e9d
@@ -54,5 +54,5 @@ mirror:
   - name: cp.icr.io/cp/manage/monitoragent:6.0.32-s390x@sha256:5cb7c4b9f49391fdc6786ca9a87464ecd5d24bde92e2e1e09b26182cc60055ee
   - name: cp.icr.io/cp/mas/mas-mcp-framework:2.2.25-s390x@sha256:128786295edf084594eaa9cd4ef6d8009a25f2d7ce3c8b51f03acf105e6f1298
   - name: cp.icr.io/cp/manage/maxloader:9.0.47-s390x@sha256:f084ff1d73da0c9a56c06cbbc9fe51c6911a62bb28589e53b05e3132999625d7
-  - name: icr.io/cpopen/ibm-mas-manage:9.2.9-s390x@sha256:9e3f94be3a0a1628933d6903bf2d9d18404816e6b977b9070660ea6c299f3dae
-  - name: icr.io/cpopen/ibm-mas-manage-webhook:9.2.9-s390x@sha256:44614ae1bf04d1679120825bb69d767179b66c27d80510a5e4fe54a0fb9cf03b
+  - name: icr.io/cpopen/ibm-mas-manage:9.2.9-s390x@sha256:5ea2d26f06c310aa1773885d1d42e4f790148bb005ff7d7d82e6f7508f22572b
+  - name: icr.io/cpopen/ibm-mas-manage-webhook:9.2.9-s390x@sha256:6a576770f3b1df4636940498618c7a8c07ab0429272698be5b1e267352e56081
