@@ -2,8 +2,8 @@ apiVersion: mirror.openshift.io/v1alpha2
 kind: ImageSetConfiguration
 mirror:
   additionalImages:
-  - name: icr.io/cpopen/ibm-mas-operator-bundle@sha256:da6dc4f8fce5767fd7a5fdfb8af136aec2871dbd8a0becc2de7bf915c950dff5
-  - name: cp.icr.io/cp/mas/ibm-mas-suite:9.0.38-ppc64le@sha256:7aade69493a62f45d2c1f75133e1b2f9ec947a7d3a6eb185884ae3ab662c631b
+  - name: icr.io/cpopen/ibm-mas-operator-bundle@sha256:1c2625a1c00deb183bb95c6f89aaebdf64ff0c7c597bdebe5d5d745d7465ebf3
+  - name: cp.icr.io/cp/mas/ibm-mas-suite:9.0.38-ppc64le@sha256:502e255782ab898a2368ad106a03a9c40993287fce3bb9e1ebb438ed15ce50c6
   - name: cp.icr.io/cp/mas/kubectl:4.2.57-ppc64le@sha256:286e9c66183402f5b55d71daeb0f79e786cc3093b6a082d6f869a908e5d0b002
   - name: cp.icr.io/cp/mas/ltpakeys-generator:3.4.18-ppc64le@sha256:3e490237e4a77cbc0573dfbe08ca5c4092fa4f5b41591d083fabddd401b080e0
   - name: cp.icr.io/cp/mas/coreapi:24.9.171-ppc64le@sha256:f84bf94fd7e384afea642a503235be57f2e6f4792548917bcfe65cdb26c0b3ca
@@ -19,7 +19,7 @@ mirror:
   - name: cp.icr.io/cp/mas/mobileapi:6.5.294-ppc64le@sha256:4d08ebf2f98fb5b9035f84dc47b52c022aee69728b664cdb016812f330c89265
   - name: cp.icr.io/cp/mas/monagent-mas:1.11.33-ppc64le@sha256:a2ab6a1dc07299428049cfd98beca9a166516db169fd12823b2aefa790eee96f
   - name: cp.icr.io/cp/mas/importuser:4.3.113-ppc64le@sha256:1fffff9de5a4097938d9ef2872485bb905dc2f188e9d1e59710844a2afa57911
-  - name: cp.icr.io/cp/mas/ibm-mas-entitymgr:9.0.38-ppc64le@sha256:1f32a647bd963267f27bbe00d925a2881f7beb1ae1f3e86a8bd5b17b3099afd2
+  - name: cp.icr.io/cp/mas/ibm-mas-entitymgr:9.0.38-ppc64le@sha256:5ed7afb3bd72aaa1ea3cafbef79ceb825506124bfc62f350771dccede3bfb1b4
   - name: cp.icr.io/cp/mas/oidcclient-reg:2.5.98-ppc64le@sha256:6f4feef35b6afd06f65026da6c9cea7ba699de5e4735ceaaacc2bc268c283dee
   - name: cp.icr.io/cp/mas/coreidp:9.2.90-ppc64le@sha256:491bfc651ea9e1c4b950b0cdd3a4fb924e56e69d829585b26a1edd0801a909fc
   - name: cp.icr.io/cp/mas/coreidp-login:5.1.168-ppc64le@sha256:4790eb8ee70a0425b4120a6440a698d31ca57160097944093fc286430f149dcc
@@ -34,4 +34,4 @@ mirror:
   - name: cp.icr.io/cp/mas/push-notification-service:2.5.50-ppc64le@sha256:ec47018d6e78e3d758ddc09181b83b383277b8b7baac367df67076d3d78b82e7
   - name: cp.icr.io/cp/mas/licensing-mediator:4.5.40-ppc64le@sha256:edb3eff6efa5f589dbcc513566e6adc184144997d93535ba52305dbbeb795118
   - name: cp.icr.io/cp/mas/licensing-sync:1.3.77-ppc64le@sha256:6e0b1132ab00d6a53228aed68bb09be633d536760fdfebac203e4cbb991d0fc3
-  - name: icr.io/cpopen/ibm-mas:9.0.38-ppc64le@sha256:5421f507974750dda4dd20eadef4e83cd569cebf8a31398bffc6bae2b914b1a2
+  - name: icr.io/cpopen/ibm-mas:9.0.38-ppc64le@sha256:ec0e0b88471a09be8059082f04d11d9f8ad6c0c963d58f240dc957bf431135e1
