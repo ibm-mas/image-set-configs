@@ -1,0 +1,9 @@
+apiVersion: mirror.openshift.io/v1alpha2
+archiveSize: 2
+kind: ImageSetConfiguration
+mirror:
+  additionalImages:
+  - name: icr.io/cpopen/db2u-day2-operator:7.7.4-21944-dev@sha256:1b6bf7a8b8c663e5ce7a20634555fe829c3a6386d3a0d90f8ec6c71a2a32a60e
+  - name: icr.io/cpopen/db2u-operator:7.7.4-21944-dev@sha256:cbf203d44371508462b81f7f588375bd034b211b5610e2877f6abec490748018
+  - name: icr.io/cpopen/ibm-db2uoperator-bundle:7.7.4-21944-dev@sha256:5f8ea65f5424862b75fcdae9defad41f9615085a9ac244b53271a341ff160c56
+  - name: icr.io/cpopen/ibm-db2uoperator-catalog:21944-dev@sha256:195fffe9dda5977a86a8cd06a1f063113263f599edd0e08f1261791e104e7848

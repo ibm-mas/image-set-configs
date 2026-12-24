@@ -1,0 +1,18 @@
+apiVersion: mirror.openshift.io/v1alpha2
+archiveSize: 2
+kind: ImageSetConfiguration
+mirror:
+  additionalImages:
+  - name: icr.io/db2u/db2u-velero-plugin:12.1.5.0-913-s390x@sha256:a09798384cf0c48b53a3fe70f3ae1c6f1189133b95deadb629dd0bcd74e25bc5
+  - name: icr.io/db2u/db2u.auxiliary.auth:12.1.5.0-913-s390x@sha256:e908363d7acecd7a268f050a1a208a8f977f3f69681f5551aadd3546855be11a
+  - name: icr.io/db2u/db2u.instdb.restricted.v2:12.1.5.0-913-s390x@sha256:a3ea3947802e6cb23524fa98b5fb2a4060d20fd3a2f1b8d51fc0a1875e7ef859
+  - name: icr.io/db2u/db2u.instdb.restricted:12.1.5.0-913-s390x@sha256:e6e2029f6669f55a6a37446557701e7ac482d728de3ae272831494448dc99849
+  - name: icr.io/db2u/db2u.instdb:12.1.5.0-913-s390x@sha256:a00e5fc675121e0193632122ba08a4db8597991ea805fac66cef74bd52372220
+  - name: icr.io/db2u/db2u.mustgather:12.1.5.0-913-s390x@sha256:01942508d9cf7ce63fae81b2238a2551e8f06c2bc82978a134dbcfba43d62d41
+  - name: icr.io/db2u/db2u.rest:12.1.5.0-913-s390x@sha256:b172b3241e023e28f892bfe43107f2911103dfc294bfc7e986c89c0613536291
+  - name: icr.io/db2u/db2u.restricted.v2:12.1.5.0-913-s390x@sha256:1578e08e7166a1d559c76399a466f36ff610701724da448fd923c7f2edbc9701
+  - name: icr.io/db2u/db2u.restricted:12.1.5.0-913-s390x@sha256:47e86fd261beb1bf4dc96ee5aa00c2bb6a7d707718944d3a1772e6e554768207
+  - name: icr.io/db2u/db2u.tools:12.1.5.0-913-s390x@sha256:2d7012d99a8ceb3a524f39c5e2f573a874a84cb493cf45b490e91f7dc0291dd0
+  - name: icr.io/db2u/db2u.update.image:12.1.5.0-913-s390x@sha256:9b07368f1265dcedd6f3ff7b74c61b481cb7588be196a55ceaa0a2823c4fb6bc
+  - name: icr.io/db2u/db2u:12.1.5.0-913-s390x@sha256:ad8c00b0f8dae9c84c53b744eb967cc55479298f25def976c41cba2658aa99ab
+  - name: icr.io/db2u/etcd:12.1.5.0-913-s390x@sha256:62042609c9eddab1e8039c961dccbfaeef5ad7db515905e7d5faf2513c53b3ef

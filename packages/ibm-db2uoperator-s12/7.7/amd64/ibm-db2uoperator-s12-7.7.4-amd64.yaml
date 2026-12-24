@@ -1,0 +1,25 @@
+apiVersion: mirror.openshift.io/v1alpha2
+archiveSize: 2
+kind: ImageSetConfiguration
+mirror:
+  additionalImages:
+  - name: icr.io/cpopen/db2u-day2-operator:7.7.4-21944-dev@sha256:1b6bf7a8b8c663e5ce7a20634555fe829c3a6386d3a0d90f8ec6c71a2a32a60e
+  - name: icr.io/cpopen/db2u-operator:7.7.4-21944-dev@sha256:cbf203d44371508462b81f7f588375bd034b211b5610e2877f6abec490748018
+  - name: icr.io/cpopen/ibm-db2uoperator-bundle:7.7.4-21944-dev@sha256:5f8ea65f5424862b75fcdae9defad41f9615085a9ac244b53271a341ff160c56
+  - name: icr.io/cpopen/ibm-db2uoperator-catalog:21944-dev@sha256:195fffe9dda5977a86a8cd06a1f063113263f599edd0e08f1261791e104e7848
+  - name: icr.io/db2u/db2u-velero-plugin:12.1.5.0-913-amd64@sha256:a339155981d0bcf650262017ffd0ee7011808bff5e31556d15357e1f6f4a7486
+  - name: icr.io/db2u/db2u.auxiliary.auth:12.1.5.0-913-amd64@sha256:ab6ff63e8e083f8d2313cd98571a3d73985812c139d100589342765089e7f504
+  - name: icr.io/db2u/db2u.db2wh.restricted.v2:12.1.5.0-913-amd64@sha256:bf3b12f2c9c5268636bc33579f547706ae40b09ba675a5abe4d79d1e9805b7fe
+  - name: icr.io/db2u/db2u.db2wh:12.1.5.0-913-amd64@sha256:4dafba1bb87972ab58d951131d36b36999ab23f373cccd38580556bfa6490620
+  - name: icr.io/db2u/db2u.instdb.restricted.v2:12.1.5.0-913-amd64@sha256:b98fe11f5b91657ec12125ecb86e7112bdab168731e0f2eae3620e4fcf259c30
+  - name: icr.io/db2u/db2u.instdb.restricted:12.1.5.0-913-amd64@sha256:21ba5f1f9c316751aa0b811566d57516d95eab4ce9a9717cc1bf2d9c107a27b3
+  - name: icr.io/db2u/db2u.instdb:12.1.5.0-913-amd64@sha256:fe4b54aa7ab4585b559bc125068fe6f66badf7dfc6c2e77599336cb0d46fe700
+  - name: icr.io/db2u/db2u.mustgather:12.1.5.0-913-amd64@sha256:ff6b9ed046e3fbd71264f8d6092ada75843b8d88c6f8e103e997f72d421cc6d5
+  - name: icr.io/db2u/db2u.qrep:12.1.5.0-63-amd64@sha256:bbfd06fc709f5b05f80cfdc83e4ad4851b3a4d05645ddf4917c91e4de352e3f7
+  - name: icr.io/db2u/db2u.rest:12.1.5.0-913-amd64@sha256:e953868ec79c0ba1d1430341d05a89be3753f96aa81716fdadd3191de2dac6d6
+  - name: icr.io/db2u/db2u.restricted.v2:12.1.5.0-913-amd64@sha256:8a02168d6f45ba4af1b6f01baec733318951de34d720eade7b0437f673fa4269
+  - name: icr.io/db2u/db2u.restricted:12.1.5.0-913-amd64@sha256:45389ea9424f3d19e6c5d276b97b77bc74aa252f125c8e733ce9cc00f2634c42
+  - name: icr.io/db2u/db2u.tools:12.1.5.0-913-amd64@sha256:81f895a01bbc8eecaa2aa3962dd04f68b4b113ef60facd51efa5f297a3306c7a
+  - name: icr.io/db2u/db2u.update.image:12.1.5.0-913-amd64@sha256:e43e0a63d901e693742278f5fe9244f75c1712138789337b32b640e78b19454e
+  - name: icr.io/db2u/db2u:12.1.5.0-913-amd64@sha256:936cbef67bb1ddff39a58a01ae040c6acb7e7047c6ed13b27b663509b2915b95
+  - name: icr.io/db2u/etcd:12.1.5.0-913-amd64@sha256:b8a8d5e6721a11b8d9eb0f6530e7d2995a989a7278c3a0f87cc0531aabb7f47c

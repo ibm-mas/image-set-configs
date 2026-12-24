@@ -1,0 +1,21 @@
+apiVersion: mirror.openshift.io/v1alpha2
+archiveSize: 2
+kind: ImageSetConfiguration
+mirror:
+  additionalImages:
+  - name: icr.io/db2u/db2u-velero-plugin:12.1.5.0-913-ppc64le@sha256:716e7ed104bc5e9a42cafc8126efc4cb3d0e503a06cab8931f92ccf7b0b46042
+  - name: icr.io/db2u/db2u.auxiliary.auth:12.1.5.0-913-ppc64le@sha256:0ce05f0adcb961fd4ca1aad04745324591c1106f6e950a5f525db4f18aa70d3e
+  - name: icr.io/db2u/db2u.db2wh.restricted.v2:12.1.5.0-913-ppc64le@sha256:28799a563eb6eca3ba2b0ec9641ff24fb05390517d4c0f17713c9457b740f35e
+  - name: icr.io/db2u/db2u.db2wh:12.1.5.0-913-ppc64le@sha256:94a1978d461e4b83f7545d966fcaf2ba0b8b20e747a8d9ac9efcf5e896dc427f
+  - name: icr.io/db2u/db2u.instdb.restricted.v2:12.1.5.0-913-ppc64le@sha256:8f94af250d957665211f5afc1f3b91f2ad46f2bcfe0992c3d22090cd123ef67f
+  - name: icr.io/db2u/db2u.instdb.restricted:12.1.5.0-913-ppc64le@sha256:557e92ee9127c493d4cb52310f738db59d5b2bc16405a2fbefc0138b75a27d33
+  - name: icr.io/db2u/db2u.instdb:12.1.5.0-913-ppc64le@sha256:b25c8249f6d8baceb101326609913663e70f04ecc876e4e7d3aa1649a116eb4b
+  - name: icr.io/db2u/db2u.mustgather:12.1.5.0-913-ppc64le@sha256:6b3a200f5b51e36ca05036a011e7d3de234a8601dc09acb4419f6d4a42135f79
+  - name: icr.io/db2u/db2u.qrep:12.1.5.0-63-ppc64le@sha256:2f0a4fe9a5750d2b0675fb6e506e0086615359ebf556cbb0f14a458a16774aa9
+  - name: icr.io/db2u/db2u.rest:12.1.5.0-913-ppc64le@sha256:9092d68d8949747c22c1c9e5b9d32a9330e725cbce9b3af787a2e73858261fe9
+  - name: icr.io/db2u/db2u.restricted.v2:12.1.5.0-913-ppc64le@sha256:8369c6d0d17a02ba8bd791a8237586d0c1137299aac81f3abdf81d4c6bb8a61c
+  - name: icr.io/db2u/db2u.restricted:12.1.5.0-913-ppc64le@sha256:9a65757f0a1571e3633824b0b3d8ff209d081e8ee1150462e65ec5d08da3024e
+  - name: icr.io/db2u/db2u.tools:12.1.5.0-913-ppc64le@sha256:fbde104c44dca14c9b1db83492f1181f9af5a74da8bb6dce1215d8f62318d53d
+  - name: icr.io/db2u/db2u.update.image:12.1.5.0-913-ppc64le@sha256:6cf481f25e5f20c340da44bb86b13bff0a9ff8c158d4d0db4d2dd531ffb7e907
+  - name: icr.io/db2u/db2u:12.1.5.0-913-ppc64le@sha256:eedec60ead48f80d617597f7966cae6d14801323f3c2f3ee90f3bddedba65c46
+  - name: icr.io/db2u/etcd:12.1.5.0-913-ppc64le@sha256:527a2ea2af8b85616cc7b73770679001152b0227fae53aa3bad81b28ff7b5b0f
